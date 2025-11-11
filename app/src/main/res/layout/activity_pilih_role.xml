@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:padding="32dp"
+    android:background="#F5F7FA"
+    tools:context=".MainActivity"> <TextView
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:text="Pilih Mode Akses"
+    android:textStyle="bold"
+    android:textSize="28sp"
+    android:textColor="#333333"
+    android:layout_marginBottom="60dp"
+    android:paddingTop="16dp" />
+
+    <Button
+        android:id="@+id/btnMasukUser"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="Pengguna"
+        android:textSize="18sp"
+        android:textAllCaps="false"
+        android:backgroundTint="#007BFF"
+        android:textColor="@android:color/white"
+        android:layout_marginBottom="24dp"
+        android:elevation="4dp"
+        android:stateListAnimator="@null"
+        style="@style/Widget.AppCompat.Button.Colored" />
+
+    <Button
+        android:id="@+id/btnMasukAdmin"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="Admin"
+        android:textSize="18sp"
+        android:textAllCaps="false"
+        android:backgroundTint="#28A745"
+        android:textColor="@android:color/white"
+        android:elevation="4dp"
+        android:stateListAnimator="@null"
+        style="@style/Widget.AppCompat.Button.Colored" />
+
+</LinearLayout>

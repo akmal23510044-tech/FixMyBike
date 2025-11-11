@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "1097760607373",
+    "firebase_url": "https://fixmybike-15df2-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "fixmybike-15df2",
+    "storage_bucket": "fixmybike-15df2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1097760607373:android:438d916528f9a7e28926c4",
+        "android_client_info": {
+          "package_name": "com.example.fixmybike"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1097760607373-vr9ivb23vfug1ghoa5bqu9ruseqns8bb.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.fixmybike",
+            "certificate_hash": "98afc73b93aa82a961b3e919909234cf8af5d1ae"
+          }
+        },
+        {
+          "client_id": "1097760607373-oj10lvgechti9ksnhv3dp5hic2n1bhn9.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAcjdT-5EcUin6p1DPs1kNm1SXpOQIEncA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1097760607373-oj10lvgechti9ksnhv3dp5hic2n1bhn9.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
